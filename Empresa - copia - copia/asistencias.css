@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+  font-family: "monospace";
+  background-image: url("fondo2.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+h1{
+    text-align: center;
+    padding: 40px;
+    font-size: 40px;
+    color: #1b1712;
+    margin-top: 20px;
+
+}
+#fecha{
+    text-align: center;
+    color: #31291d;
+    font-weight: normal;
+    font-size: 30px;
+}
+
+.container{
+    width: 700px;
+    background: whitesmoke;
+    padding: 20px;
+    margin: auto;
+    margin-top: 20px;
+}
+
+.acceso{
+    color: #744c17;
+    text-decoration: none;
+}
+
+.ide {
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+input{
+    width: 100%;
+    padding: 30px;
+    outline: none;
+}
+
+.botones{
+    display: flex;
+    margin-top: 10px;
+}
+
+.entrada{
+    background: #7a6448;
+    width: 100%;
+    padding: 25px 35px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+.salida{
+    background: #705838;
+    width: 100%;
+    padding: 25px 35px;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+
+

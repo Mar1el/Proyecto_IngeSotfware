@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Historial</title>
+    <link rel="stylesheet" href="historial.css">
+</head>
+<body>
+        <nav class="navbar">
+         <div class="logo">EMPRESA XY</div>
+
+                 <ul>
+                    <li><a href="dashboard.html">Inicio</a></li>
+                    <li><a href="asistencias.html">Registrar Asistencia</a></li>
+                    <li><a href="historial.html">Historial de Asistencias</a></li>
+        <button onclick="cerrarSesion()">Cerrar sesión</button>
+                 </ul>
+     </nav>
+
+  <h1>Historial de Asistencias</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Tipo</th>
+            <th>Fecha</th>
+        </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+</table>
+
+<script src="script.js"></script>
+<script>
+verificarSesion();
+</script>
+
+        <!--  BOTONES EXTRA -->
+        <button onclick="borrar()">Borrar todo</button>
+        <button onclick="exportarExcel()">Exportar a Excel</button>
+</body>
+</html>

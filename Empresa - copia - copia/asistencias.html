@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="asistencias.css">
+    
+</head>
+<body>
+    <h1>BIENVENIDO, REGISTRA TU ASISTENCIA</h1>
+    <h2 id="fecha"></h2> 
+
+    <div class="container"> 
+        <a class= "acceso" href="dashboard.html">Regresar</a> 
+        <p class="ide">Ingrese su ID</p>
+        <form>
+            <input type="text" id="nombre" placeholder="ID" name="txtid1">
+            <div class="botones"> 
+            <a class="entrada" href="#" onclick="guardar('Entrada'); return false;">Entrada</a>
+<a class="salida" href="#" onclick="guardar('Salida'); return false;">Salida</a>
+            </div>
+        </form>
+
+
+    </div>
+
+   <script src="script.js"></script>
+    <script>
+        setInterval(() => {
+        let fecha=new Date();
+        let fechaHora=fecha.toLocaleString();
+        document.getElementById("fecha").textContent=fechaHora;
+        }, 1000);
+    </script>
+    <script>
+verificarSesion();
+</script>
+
+</body>
+</html>

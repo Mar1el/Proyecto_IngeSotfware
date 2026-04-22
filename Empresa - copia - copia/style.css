@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+  }
+
+body {
+    font-family: monospace;
+    background-image: url('fondo2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+    }
+
+   .form-login {
+        width: 500px;
+        height: 340px;
+        background: #7a6448;
+        margin:auto;
+        margin-top: 145px;
+        box-shadow: 7px 13px 37px #1b1712;
+        padding: 20px 30px;
+        border-top: 4px solid #b1ba8e;
+        color: #ffffff;
+        position: relative;
+        z-index: 100;
+    }
+
+    .form-login h5 {
+        margin: 0;
+        text-align: center;
+        height: 40px;
+        margin-bottom: 30px;
+        border-bottom: 1px solid;
+        font-size: 20px;
+    }
+
+    .controls {
+        width: 100%;
+        border: 1px solid #32462a;
+        margin-bottom: 15px;
+        padding: 11px 1px;
+        background: #d4ddb1;
+        font-size: 14px;
+        font-weight: boid;
+    }
+
+    .buttons {
+        width: 100%;
+        height: 40px;
+        background: #4b3f2f;
+        border: none;
+        margin-bottom: 16px;
+        display: block;
+        text-align: center;
+        line-height: 40px;
+        margin-top: 20px;
+        border-radius: 5px;
+        color: white;
+        text-decoration: none;
+        position: relative;
+        z-index: 20;
+        cursor: pointer;
+        position: relative;
+        z-index: 200;
+        cursor: pointer;
+        }
+
+    .buttons:hover {
+        background: #5a4632;
+        }
+
+    .form-login p{
+        height: 40px;
+        text-align: center;
+        border-bottom: 1px solid;
+        position: relative;
+        z-index: 10;
+        }
+
+    .form-login a{
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+        }
+    .form-login a{
+        text-decoration: underline;
+        }
